@@ -1,0 +1,1031 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mi boleto NEXT 2026 · Jonathan Isai Leal Cruz</title>
+<style>
+:root{--bg:#f3f1ee;--white:#fff;--ink:#17242a;--muted:#52636a;--line:#dbe4e1;--green:#087f72;--mint:#7de2c6;--wine:#831d3e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+.wrap{max-width:1080px;margin:auto;padding:24px 20px 64px}
+header{background:linear-gradient(120deg,#59152d,var(--wine));color:white;border-radius:24px;padding:clamp(22px,5vw,52px)}
+h1{font-size:clamp(32px,6vw,58px);letter-spacing:-.05em;line-height:1.05;margin:8px 0 14px}
+h1 span{color:var(--mint)}header p{margin:4px 0}.intro{font-size:14px;color:#f2dce4}
+.identity{margin-top:20px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr))}
+.identity label{display:block;font-size:13px}.identity input{background:#fff;color:var(--ink);width:100%;margin-top:4px}
+.identity-print{display:none}
+nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:2;background:var(--bg);box-shadow:0 5px 12px #17242a0b}
+nav a,button{border:1px solid var(--line);border-radius:999px;padding:7px 13px;background:white;color:var(--ink);font:inherit;font-size:13.5px;text-decoration:none;cursor:pointer}
+nav a:hover,button:hover{border-color:var(--green)}:focus-visible{outline:3px solid #27a390;outline-offset:2px}
+.primary{background:var(--green);color:white;border-color:var(--green)}.spacer{flex:1}
+.day{margin:32px 0 14px;display:flex;align-items:center;gap:10px}
+.day h2{display:inline-block;background:var(--wine);color:white;border-radius:10px;padding:5px 13px;font-size:16px;margin:0}
+.day span{color:var(--muted);font-size:14px}
+.timeline{list-style:none;margin:0;padding:0 0 0 26px;border-left:3px solid #80c8ba}
+.eventcard{position:relative;background:white;border:1px solid var(--line);border-left:5px solid var(--green);border-radius:16px;padding:18px 20px;margin:0 0 18px}
+.eventcard:before{content:"";width:13px;height:13px;position:absolute;left:-39px;top:24px;border:3px solid var(--green);border-radius:50%;background:white}
+.eventcard h3{margin:10px 0 6px;font-size:20px;line-height:1.3;overflow-wrap:anywhere}
+.meta,.small{color:var(--muted);font-size:13.5px;margin:2px 0}
+.badge{display:inline-block;background:#e3f5ee;color:#075f55;padding:4px 10px;border-radius:7px;font-size:12.5px;font-weight:700}
+.cardhead{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.cardhead button{flex:none;padding:6px 16px;font-size:13.5px}
+.speaker-box{display:flex;align-items:center;gap:11px;margin:8px 0 10px;padding:7px 11px;background:#f7faf9;border:1px solid #e3ece9;border-radius:12px;max-width:fit-content}
+.speaker-avatar{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid var(--green);background:#e3f5ee;flex:none}
+.speaker-info{display:flex;flex-direction:column;line-height:1.3}
+.speaker-name{font-weight:700;font-size:14px;color:var(--ink)}
+.speaker-role{font-size:12.5px;color:var(--muted)}
+.thumb-strip{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:10px 0 10px}
+.thumb-btn{border:1px solid #cbd7d3;border-radius:9px;padding:0;background:#17242a;overflow:hidden;width:146px;height:84px;display:block;flex:none}
+.thumb-btn:hover{border-color:var(--green);transform:translateY(-1px)}
+.thumb-btn img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb-count{color:var(--muted);font-size:13.5px}
+.reflections{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.reflections section{padding:11px;border-radius:10px;background:#f3f7f5;overflow-wrap:anywhere}
+h4{margin:0;font-size:14px;color:#075f55}.reflections p{font-size:14px;margin:5px 0 0;white-space:pre-wrap}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px;margin-top:12px}
+figure{margin:0;min-width:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;break-inside:avoid}
+figure button{border:0;border-radius:0;background:#f5f5f3;display:block;width:100%;padding:0}
+figure img{width:100%;height:156px;display:block;object-fit:contain}
+figcaption{font-size:12px;color:var(--muted);padding:6px 9px;overflow-wrap:anywhere}
+.attachments{margin-top:12px}.links{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+.links a{padding:4px 10px;border:1px solid var(--line);border-radius:8px;color:#075f55;overflow-wrap:anywhere;max-width:100%;text-decoration:none;font-size:13px;background:#f8fbfa}
+.links a:hover{border-color:var(--green)}
+.card-details{margin-top:6px}
+.card-details>summary{cursor:pointer;color:#075f55;font-size:14px;font-weight:700;padding:4px 0;user-select:none}
+dialog{border:1px solid var(--line);border-radius:16px;padding:18px;max-width:min(680px,calc(100vw - 28px));width:100%;max-height:90vh}
+dialog::backdrop{background:#17242ab5}dialog h2{margin:0 0 8px;font-size:20px}dialog label{display:block;margin:10px 0;font-weight:600}
+textarea,input{font:inherit;border:1px solid #b8c8c2;border-radius:8px;padding:7px}
+textarea{display:block;width:100%;min-height:76px;resize:vertical}
+input[type=file],input[type=url],input[type=text]{width:100%}.buttons{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin-top:12px}
+#large{display:block;max-width:100%;max-height:75vh;margin:8px auto;object-fit:contain}
+#existing{list-style:none;padding:0}#existing label{font-weight:400;overflow-wrap:anywhere}
+#status,#editStatus{min-height:1.5em}.error{color:#a32441}
+.search-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:end;width:100%}
+.search-tools label{display:grid;gap:3px;font-size:13px;font-weight:650}
+.search-tools label:first-child{flex:1;min-width:min(220px,100%)}
+.search-tools input,.search-tools select{min-width:0;width:100%;background:white;color:var(--ink);border:1px solid #b8c8c2;border-radius:8px;padding:8px;font:inherit}
+.search-tools button,nav a,dialog button{min-height:40px;display:inline-flex;align-items:center;justify-content:center}
+.day-anchor{scroll-margin-top:185px}
+.viewer-actions{justify-content:space-between;align-items:center}
+.preview-grid{display:flex;gap:8px;flex-wrap:wrap}
+.preview-grid figure{width:110px}.preview-grid img{height:70px}
+:disabled{opacity:.55;cursor:default}
+.skip{position:absolute;left:12px;top:0;z-index:3;transform:translateY(-120%);background:white;padding:10px;color:var(--green)}
+.skip:focus{transform:none}
+@media(max-width:720px){
+ .wrap{padding:12px}.reflections{grid-template-columns:1fr}.timeline{padding-left:15px}
+ .eventcard:before{left:-28px}.eventcard{padding:12px}
+ nav .day-link{display:none}.day-anchor{scroll-margin-top:210px}
+ .search-tools label:first-child{min-width:min(150px,100%)}
+}
+@media print{
+ @page{size:A4;margin:12mm}
+ body,.wrap{background:#fff;padding:0;margin:0;color:#111}
+ header,.day h2{background:#fff;color:#111;border:1px solid #bbb}
+ header{padding:12px}h1 span,.intro{color:#222}
+ nav,dialog,.no-print,.identity,.thumb-strip,#results,.skip{display:none!important}
+ .identity-print{display:block}.timeline{border:0;padding:0}
+ .eventcard{break-inside:avoid;page-break-inside:avoid;border:1px solid #888;padding:9px;margin-bottom:10px}
+ .eventcard:before{display:none}.day{break-after:avoid}.reflections{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .reflections section{padding:5px;border:1px solid #ddd}.reflections p{font-size:10pt}
+ .gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ figure,figure button{break-inside:avoid}figure img{height:34mm}
+ figcaption{font-size:8pt}a{color:#111}
+ [hidden]{display:revert!important}
+ .card-details>summary{display:none!important}
+ .card-details:not([open])::details-content{content-visibility:visible!important;display:block!important;block-size:auto!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#timeline">Ir a las actividades</a>
+<div class="wrap">
+<header>
+<p>2.º Congreso Internacional NEXT UTXJ · 23–27 de noviembre de 2026</p>
+<h1>Mi boleto <span>NEXT 2026</span></h1>
+<p><strong>Jonathan Isai Leal Cruz</strong> · Matrícula 240603 · Ingeniería en Tecnologías de la Información</p>
+<div class="identity">
+<label>Docente <input id="teacher" placeholder="Nombre del docente"></label>
+<label>Grupo <input id="group" value="7.º Cuatrimestre · Grupo B" placeholder="Grupo"></label>
+</div>
+<p class="identity-print" id="identityPrint"></p>
+</header>
+
+<nav aria-label="Navegación y búsqueda">
+<div class="search-tools">
+<label>Buscar actividad o ponente<input id="search" type="search" placeholder="Ej. BigQuery, Scikit-Learn, PLN, Emiliano"></label>
+<label>Día del congreso<select id="dayFilter">
+  <option value="">Todos los días (Lun 23 – Vie 27)</option>
+  <option value="2026-11-23">Lunes 23 de noviembre (Ponencias)</option>
+  <option value="2026-11-24">Martes 24 de noviembre (Ponencias)</option>
+  <option value="2026-11-25">Miércoles 25 de noviembre (Ponencias)</option>
+  <option value="2026-11-26">Jueves 26 de noviembre (2 Talleres)</option>
+  <option value="2026-11-27">Viernes 27 de noviembre (Ponencias y Magistral)</option>
+</select></label>
+<button type="button" id="clearFilters">Limpiar</button>
+</div>
+<a class="day-link" href="#day-2026-11-23">Lun 23</a>
+<a class="day-link" href="#day-2026-11-24">Mar 24</a>
+<a class="day-link" href="#day-2026-11-25">Mié 25</a>
+<a class="day-link" href="#day-2026-11-26">Jue 26</a>
+<a class="day-link" href="#day-2026-11-27">Vie 27</a>
+<a class="day-link" href="https://drive.google.com/drive/folders/1p9Pi2H3V-aVXNAoiqNVZUEE0PchobKE5?usp=drive_link" target="_blank" rel="noopener">Drive</a>
+<span class="spacer"></span>
+<button type="button" id="export">Respaldar</button>
+<button type="button" id="restore">Restaurar</button>
+<input type="file" id="backupFile" accept=".json,application/json" hidden>
+<button type="button" class="primary" id="print">Imprimir / PDF</button>
+</nav>
+
+<p class="small no-print">Línea del tiempo semanal con tus ponencias de lunes, martes, miércoles y viernes, más tus dos talleres prácticos del jueves en <strong>Lab 2 y Lab 3</strong>, junto con la fotografía de cada ponente y tus capturas vinculadas de <strong>Congreso UTXJ</strong>.</p>
+<p class="small no-print" id="status" role="status"></p>
+<p id="results" class="small no-print" role="status"></p>
+<main id="timeline" tabindex="-1"></main>
+</div>
+
+<dialog id="editor" aria-labelledby="editTitle">
+<form id="editForm">
+<h2 id="editTitle">Editar actividad</h2>
+<label>Título de la conferencia o taller <input type="text" id="editEventTitle"></label>
+<label>Nombre del ponente <input type="text" id="editSpeakerName"></label>
+<label>Foto del ponente (subir imagen) <input type="file" accept="image/*" id="speakerPhotoFile"></label>
+<div id="editFields"></div>
+<label>Agregar evidencias (capturas o fotos) <input type="file" accept="image/*" multiple id="photos"></label>
+<p class="small">Las imágenes nuevas se convierten a JPEG y se reducen a un máximo de 800 px de ancho.</p>
+<div class="preview-grid" id="uploadPreview" aria-label="Vista previa de nuevas imágenes"></div>
+<label>Enlace de evidencia en Drive (opcional) <input type="url" id="link" placeholder="https://drive.google.com/..."></label>
+<div id="list"></div>
+<p id="editStatus" class="small error" role="status"></p>
+<div class="buttons"><button type="button" id="cancel">Cancelar</button><button class="primary" id="save" type="submit">Guardar cambios</button></div>
+</form>
+</dialog>
+
+<dialog id="viewer" aria-labelledby="imageTitle">
+<div class="buttons viewer-actions"><button type="button" id="previousImage">Anterior</button><span id="imagePosition" role="status"></span><button type="button" id="nextImage">Siguiente</button><button type="button" id="closeImage">Cerrar</button></div>
+<h2 id="imageTitle"></h2><img id="large" alt="">
+</dialog>
+
+<script type="application/json" id="events">[
+  {
+    "id": "lun-09",
+    "date": "2026-11-23",
+    "dayLabel": "Lunes 23 · Ponencias",
+    "start": "09:00",
+    "end": "10:00",
+    "kind": "Ponencia virtual",
+    "title": "De las Palabras a la Inteligencia Artificial: PLN en Español",
+    "speaker": "Dr. Víctor Giovanni Morales Trujillo",
+    "speakerRole": "Especialista en Procesamiento de Lenguaje Natural",
+    "speakerAsset": "spk_lun_09",
+    "speakerColor": "#087f72",
+    "place": "Conferencia virtual",
+    "reflection": [
+      "Comprendí que el procesamiento de lenguaje natural en español enfrenta retos propios por la riqueza de modismos, polisemia y variaciones regionales, por lo que una IA requiere analizar contexto y estructura semántica.",
+      "Me llamó la atención cómo se transforman las palabras en representaciones vectoriales para que los modelos reconozcan patrones y relaciones dentro de un texto en español.",
+      "Voy a estructurar un conjunto de frases de prueba en español con casos ambiguos para evaluar cómo cambia la precisión de clasificación al conservar el contexto."
+    ],
+    "evidences": [
+      {
+        "kind": "image",
+        "asset": "drv_lun_09",
+        "driveId": "178QBv8IDGUIETNADdAUIND4P4MCgEbuj",
+        "label": "Captura de pantalla congreso.jpg (09:04 a. m.)"
+      }
+    ],
+    "links": [
+      {
+        "label": "Ver original en Google Drive",
+        "url": "https://drive.google.com/open?id=178QBv8IDGUIETNADdAUIND4P4MCgEbuj"
+      }
+    ]
+  },
+  {
+    "id": "lun-10",
+    "date": "2026-11-23",
+    "dayLabel": "Lunes 23 · Ponencias",
+    "start": "10:00",
+    "end": "11:00",
+    "kind": "Ponencia virtual",
+    "title": "Innovación digital con Inteligencia Artificial responsable e inclusiva: sesgos algorítmicos, transparencia y representación equitativa",
+    "speaker": "Dra. Yenny Villuendas-Rey",
+    "speakerRole": "Investigadora Titular · CIDETEC - Instituto Politécnico Nacional (IPN)",
+    "speakerAsset": "spk_lun_10",
+    "speakerColor": "#831d3e",
+    "place": "Conferencia virtual",
+    "reflection": [
+      "Me quedó claro que los sistemas de IA reflejan la calidad y diversidad de los datos con los que son entrenados; sin representación equitativa, los algoritmos pueden reproducir sesgos.",
+      "Me interesó el análisis sobre cómo detectar sesgos ocultos cuando las métricas globales aparentan ser altas y la importancia de la transparencia en la toma de decisiones.",
+      "En mis próximos proyectos revisaré el balance de los conjuntos de datos de entrenamiento y documentaré las limitaciones del modelo."
+    ],
+    "evidences": [
+      {
+        "kind": "image",
+        "asset": "drv_lun_10",
+        "driveId": "1349-uo8PkA-GKafolWMtUhszMSnz44UE",
+        "label": "Jonathan Isai Leal Cruz - 240603.jpg (Carpeta 1 · 10:06 a. m.)"
+      }
+    ],
+    "links": [
+      {
+        "label": "Ver original en Google Drive (Carpeta 1)",
+        "url": "https://drive.google.com/open?id=1349-uo8PkA-GKafolWMtUhszMSnz44UE"
+      }
+    ]
+  },
+  {
+    "id": "lun-11",
+    "date": "2026-11-23",
+    "dayLabel": "Lunes 23 · Ponencias",
+    "start": "11:00",
+    "end": "12:00",
+    "kind": "Ponencia virtual",
+    "title": "No se acabó el futuro: cómo trabajar con IA, LLMs y agentes sin quedarte atrás",
+    "speaker": "Mtra. Erika Vilches González",
+    "speakerRole": "Especialista en IA Aplicada y Agentes LLM",
+    "speakerAsset": "spk_lun_11",
+    "speakerColor": "#1d5b83",
+    "place": "Conferencia virtual",
+    "reflection": [
+      "Aprendí que los modelos de lenguaje y agentes de IA potencian el trabajo técnico, pero exigen criterio humano para formular instrucciones claras, supervisar resultados y asumir responsabilidad.",
+      "Me llamó la atención el enfoque práctico sobre cómo los desarrolladores deben aprender a orquestar y auditar agentes de IA sin depender ciegamente de sus salidas.",
+      "Voy a integrar un flujo de verificación y pruebas unitarias cada vez que utilice un LLM o agente como apoyo en tareas de desarrollo."
+    ],
+    "evidences": [
+      {
+        "kind": "image",
+        "asset": "drv_lun_11",
+        "driveId": "1aOs2EkLlX8tUTSh07n2zPL1DaQRP10xA",
+        "label": "Jonathan Isai Leal Cruz - 240603 (1).jpg (Carpeta 2 · 11:23 a. m.)"
+      }
+    ],
+    "links": [
+      {
+        "label": "Ver original en Google Drive (Carpeta 2)",
+        "url": "https://drive.google.com/open?id=1aOs2EkLlX8tUTSh07n2zPL1DaQRP10xA"
+      }
+    ]
+  },
+  {
+    "id": "lun-13",
+    "date": "2026-11-23",
+    "dayLabel": "Lunes 23 · Ponencias",
+    "start": "13:00",
+    "end": "14:00",
+    "kind": "Ponencia virtual",
+    "title": "Ingeniería de contexto y optimización de tokens en modelos de lenguaje",
+    "speaker": "Ponente invitado NEXT UTXJ",
+    "speakerRole": "Conferencista · Bloque Virtual Lunes 23",
+    "speakerAsset": "spk_lun_13",
+    "speakerColor": "#4f6d2a",
+    "place": "Conferencia virtual",
+    "reflection": [
+      "Comprendí que proporcionar el contexto adecuado desde el inicio reduce iteraciones innecesarias y mejora la precisión de las respuestas en modelos de razonamiento.",
+      "Me llamó la atención cómo cada ciclo de razonamiento adicional consume más tokens y recursos cuando la instrucción inicial es ambigua.",
+      "Estructuraré prompts con contexto técnico delimitado y ejemplos concretos antes de ejecutar tareas complejas."
+    ],
+    "evidences": [
+      {
+        "kind": "image",
+        "asset": "drv_lun_13",
+        "driveId": "1E6v9aOr4YdMbbkTrbzICkH7FFNhDbDFv",
+        "label": "Jonathan Isai Leal Cruz - 240603 (2).jpg (Carpeta 3 · 01:14 p. m.)"
+      }
+    ],
+    "links": [
+      {
+        "label": "Ver original en Google Drive (Carpeta 3)",
+        "url": "https://drive.google.com/open?id=1E6v9aOr4YdMbbkTrbzICkH7FFNhDbDFv"
+      }
+    ]
+  },
+  {
+    "id": "lun-14",
+    "date": "2026-11-23",
+    "dayLabel": "Lunes 23 · Ponencias",
+    "start": "14:00",
+    "end": "15:00",
+    "kind": "Ponencia virtual",
+    "title": "Hackeando Mentes: La ingeniería Social y su impacto en México",
+    "speaker": "MGTI Ricardo Luis Ignacio Sánchez",
+    "speakerRole": "Docente e Investigador · Universidad Autónoma de Baja California Sur (UABCS)",
+    "speakerAsset": "spk_lun_14",
+    "speakerColor": "#831d3e",
+    "place": "Conferencia virtual",
+    "reflection": [
+      "Comprendí que gran parte de los incidentes de seguridad explotan la confianza humana antes que vulnerabilidades técnicas, por lo que la prevención y verificación son esenciales.",
+      "Me interesaron los casos reales de phishing, vishing, smishing y manipulación psicológica que afectan incluso a perfiles técnicos en México.",
+      "Voy a reforzar la autenticación multifactor y compartir una guía breve de detección de ingeniería social con mi equipo de trabajo."
+    ],
+    "evidences": [
+      {
+        "kind": "image",
+        "asset": "drv_lun_14",
+        "driveId": "1g53m7V7dMqdwkuvH_isW_yB87q6V-XGY",
+        "label": "Jonathan Isai Leal Cruz - 240603 (3).jpg (Carpeta 4 · 02:04 p. m.)"
+      }
+    ],
+    "links": [
+      {
+        "label": "Ver original en Google Drive (Carpeta 4)",
+        "url": "https://drive.google.com/open?id=1g53m7V7dMqdwkuvH_isW_yB87q6V-XGY"
+      }
+    ]
+  },
+  {
+    "id": "lun-15",
+    "date": "2026-11-23",
+    "dayLabel": "Lunes 23 · Ponencias",
+    "start": "15:00",
+    "end": "16:00",
+    "kind": "Ponencia virtual",
+    "title": "IA en entornos de desarrollo reales",
+    "speaker": "Ing. Irving Jahir Ramírez Flores",
+    "speakerRole": "Ingeniero de Software · Desarrollo con IA",
+    "speakerAsset": "spk_lun_15",
+    "speakerColor": "#087f72",
+    "place": "Conferencia virtual",
+    "reflection": [
+      "Entendí que los asistentes de programación aceleran el ciclo de desarrollo, pero debemos dominar las bases técnicas para auditar el código y no solo copiar y pegar.",
+      "Me interesó la discusión sobre los bugs silenciosos en seguridad, lógica y bases de datos que la IA puede introducir si no se revisan antes de producción.",
+      "Aplicaré revisiones de código y pruebas automatizadas antes de aceptar sugerencias generadas por IA en mis repositorios."
+    ],
+    "evidences": [
+      {
+        "kind": "image",
+        "asset": "drv_lun_15",
+        "driveId": "1DFlouxk36VPwc8H241WViFi02VIpMFkv",
+        "label": "Jonathan Isai Leal Cruz 240603.jpg (Carpeta 5 · 03:50 p. m.)"
+      }
+    ],
+    "links": [
+      {
+        "label": "Ver original en Google Drive (Carpeta 5)",
+        "url": "https://drive.google.com/open?id=1DFlouxk36VPwc8H241WViFi02VIpMFkv"
+      }
+    ]
+  },
+  {
+    "id": "mar-10",
+    "date": "2026-11-24",
+    "dayLabel": "Martes 24 · Ponencias",
+    "start": "10:00",
+    "end": "13:00",
+    "kind": "Ciclo de Ponencias",
+    "title": "Ponencias de Especialidad en Tecnologías de la Información (Día 2)",
+    "speaker": "Conferencistas invitados · NEXT UTXJ 2026",
+    "speakerRole": "2.º Congreso Internacional NEXT UTXJ · Jornada de Ponencias",
+    "speakerAsset": "spk_mar_10",
+    "speakerColor": "#1d5b83",
+    "place": "Sede UTXJ / Virtual",
+    "reflection": [
+      "Reforcé la importancia de integrar tecnologías digitales, analítica de datos en tiempo real y automatización para optimizar procesos productivos y de servicios.",
+      "Me llamó la atención la transición de bases de datos transaccionales tradicionales hacia arquitecturas analíticas modernas en la nube.",
+      "Documentaré métricas de desempeño y flujo de datos en mis proyectos integradores de 7.º cuatrimestre."
+    ],
+    "evidences": [],
+    "links": []
+  },
+  {
+    "id": "mie-10",
+    "date": "2026-11-25",
+    "dayLabel": "Miércoles 25 · Ponencias",
+    "start": "10:00",
+    "end": "13:00",
+    "kind": "Ciclo de Ponencias",
+    "title": "Ponencias de Arquitecturas de Software, Nube y Ciencia de Datos (Día 3)",
+    "speaker": "Investigadores y especialistas TI · NEXT UTXJ 2026",
+    "speakerRole": "2.º Congreso Internacional NEXT UTXJ · Jornada de Ponencias",
+    "speakerAsset": "spk_mie_10",
+    "speakerColor": "#831d3e",
+    "place": "Sede UTXJ",
+    "reflection": [
+      "Comprendí cómo se diseñan servicios escalables y seguros protegiendo la integridad y gobernanza de la información.",
+      "Me llamó la atención la importancia de preparar y limpiar conjuntos de datos antes de entrenar modelos predictivos.",
+      "Aplicaré principios de mínimo privilegio, respaldo automatizado y validación de datos en mis prácticas de laboratorio."
+    ],
+    "evidences": [],
+    "links": []
+  },
+  {
+    "id": "jue-taller-1",
+    "date": "2026-11-26",
+    "dayLabel": "Jueves 26 · Talleres",
+    "start": "09:00",
+    "end": "11:00",
+    "kind": "Taller · Presencial · Lab 3",
+    "title": "Conociendo BigQuery y SQL en la nube",
+    "speaker": "Ing. Ángel Iván Pérez Morales",
+    "speakerRole": "Instructor de Taller · Google Cloud / BigQuery · Lab 3",
+    "speakerAsset": "spk_jue_1",
+    "speakerColor": "#087f72",
+    "place": "Laboratorio 3 · UTXJ (Presencial)",
+    "reflection": [
+      "Aprendí cómo funciona la arquitectura serverless de Google BigQuery, la organización en proyectos, datasets y tablas, y la ejecución de consultas SQL analíticas a gran escala sin administrar infraestructura.",
+      "Me llamó la atención la velocidad de procesamiento columnar y la facilidad para analizar grandes volúmenes de datos con sintaxis SQL estándar directamente en la nube.",
+      "Migraré una base de datos de práctica a BigQuery para construir consultas de agregación, vistas analíticas y optimizar costos de escaneo."
+    ],
+    "evidences": [],
+    "links": []
+  },
+  {
+    "id": "jue-taller-2",
+    "date": "2026-11-26",
+    "dayLabel": "Jueves 26 · Talleres",
+    "start": "11:00",
+    "end": "13:00",
+    "kind": "Taller · Presencial · Lab 2",
+    "title": "De los Datos a la Predicción: Construcción de Modelos de Machine Learning con Scikit-Learn",
+    "speaker": "D.C.C. Gerardo Acevedo Sánchez · D.C.C. Rodolfo Salgado Rivera · Dr. Cornelio Yáñez Márquez",
+    "speakerRole": "Investigadores del Centro de Investigación en Computación (CIC - IPN) · Lab 2",
+    "speakerAsset": "spk_jue_2",
+    "speakerColor": "#1d5b83",
+    "place": "Laboratorio 2 · UTXJ (Presencial)",
+    "reflection": [
+      "Comprendí el flujo completo de Machine Learning supervisado con Scikit-Learn: limpieza e imputación de datos faltantes, codificación de variables, separación train/test, validación cruzada (K-Fold) y métricas como matriz de confusión, precisión, recall y F1-score.",
+      "Me llamó la atención la regla de oro explicada por los investigadores del CIC-IPN: ajustar transformadores y modelos únicamente con los datos de entrenamiento (fit en train) usando Pipelines para evitar fuga de información.",
+      "Aplicaré Pipelines de Scikit-Learn y validación cruzada estratificada en mis notebooks de Python y Google Colab para evaluar modelos de clasificación de forma honesta."
+    ],
+    "evidences": [],
+    "links": []
+  },
+  {
+    "id": "vie-10",
+    "date": "2026-11-27",
+    "dayLabel": "Viernes 27 · Ponencias y Clausura",
+    "start": "10:00",
+    "end": "11:30",
+    "kind": "Conferencia Magistral y Ponencias",
+    "title": "El Reloj: Disciplina, Resiliencia y Mentalidad de Alto Rendimiento (y Ponencias de Cierre)",
+    "speaker": "Emiliano Hernández Uscanga",
+    "speakerRole": "Pentatleta Olímpico Mexicano · Conferencia Magistral de Clausura",
+    "speakerAsset": "spk_vie_10",
+    "speakerColor": "#831d3e",
+    "place": "Auditorio / Gimnasio UTXJ (Presencial)",
+    "reflection": [
+      "Aprendí que los resultados extraordinarios se construyen con disciplina diaria, gestión precisa del tiempo y constancia incluso en momentos de máxima presión.",
+      "Me llamó la atención su trayectoria representando a México en pentatlón moderno y cómo la preparación integral marca la diferencia cuando cada segundo cuenta.",
+      "Organizaré mis metas académicas y profesionales por bloques de enfoque diario manteniendo disciplina constante en cada entrega."
+    ],
+    "evidences": [
+      {
+        "kind": "image",
+        "asset": "drv_vie_10",
+        "driveId": "1NhJylT3DCb2c6OUaFbDTxQ0stWgnTDMQ",
+        "label": "IMG_20261127_100604.jpg (Carpeta Viernes · 10:06 a. m.)"
+      }
+    ],
+    "links": [
+      {
+        "label": "Ver original en Google Drive (Carpeta Viernes)",
+        "url": "https://drive.google.com/open?id=1NhJylT3DCb2c6OUaFbDTxQ0stWgnTDMQ"
+      }
+    ]
+  }
+]</script>
+<script type="application/json" id="assets">{
+  "drv_lun_09": "https://drive.google.com/thumbnail?id=178QBv8IDGUIETNADdAUIND4P4MCgEbuj&sz=w1200",
+  "drv_lun_10": "https://drive.google.com/thumbnail?id=1349-uo8PkA-GKafolWMtUhszMSnz44UE&sz=w1200",
+  "drv_lun_11": "https://drive.google.com/thumbnail?id=1aOs2EkLlX8tUTSh07n2zPL1DaQRP10xA&sz=w1200",
+  "drv_lun_13": "https://drive.google.com/thumbnail?id=1E6v9aOr4YdMbbkTrbzICkH7FFNhDbDFv&sz=w1200",
+  "drv_lun_14": "https://drive.google.com/thumbnail?id=1g53m7V7dMqdwkuvH_isW_yB87q6V-XGY&sz=w1200",
+  "drv_lun_15": "https://drive.google.com/thumbnail?id=1DFlouxk36VPwc8H241WViFi02VIpMFkv&sz=w1200",
+  "drv_vie_10": "https://drive.google.com/thumbnail?id=1NhJylT3DCb2c6OUaFbDTxQ0stWgnTDMQ&sz=w1200"
+}</script>
+
+<script>
+(() => {
+  const STORAGE_KEY = "next2026_jonathan_leal_240603_v4";
+  const REFLECTION_TITLES = [
+    "¿Qué aprendí?",
+    "¿Qué me llamó la atención?",
+    "¿Cómo lo aplicaré?"
+  ];
+
+  const defaultEvents = JSON.parse(document.getElementById("events").textContent);
+  const defaultAssets = JSON.parse(document.getElementById("assets").textContent);
+
+  let state = loadState();
+  let editingId = null;
+  let pendingUploads = [];
+  let pendingSpeakerAvatar = null;
+  let viewerImages = [];
+  let viewerIndex = 0;
+
+  const $ = (id) => document.getElementById(id);
+  const timelineEl = $("timeline");
+  const statusEl = $("status");
+  const resultsEl = $("results");
+  const searchEl = $("search");
+  const dayFilterEl = $("dayFilter");
+  const teacherEl = $("teacher");
+  const groupEl = $("group");
+  const identityPrintEl = $("identityPrint");
+
+  function loadState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed && Array.isArray(parsed.events)) {
+          return {
+            teacher: parsed.teacher || "",
+            group: parsed.group || "7.º Cuatrimestre · Grupo B",
+            events: parsed.events,
+            assets: Object.assign({}, defaultAssets, parsed.assets || {})
+          };
+        }
+      }
+    } catch (e) {}
+    return {
+      teacher: "",
+      group: "7.º Cuatrimestre · Grupo B",
+      events: structuredClone(defaultEvents),
+      assets: structuredClone(defaultAssets)
+    };
+  }
+
+  function saveState(msg) {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      if (msg) statusEl.textContent = msg;
+    } catch (e) {
+      statusEl.textContent = "No se pudo guardar en localStorage (espacio lleno). Usa «Respaldar».";
+    }
+  }
+
+  function syncIdentity() {
+    teacherEl.value = state.teacher || "";
+    groupEl.value = state.group || "";
+    const parts = [];
+    if (state.teacher) parts.push("Docente: " + state.teacher);
+    if (state.group) parts.push("Grupo: " + state.group);
+    identityPrintEl.textContent = parts.join(" · ");
+  }
+
+  teacherEl.addEventListener("input", () => {
+    state.teacher = teacherEl.value;
+    syncIdentity();
+    saveState();
+  });
+
+  groupEl.addEventListener("input", () => {
+    state.group = groupEl.value;
+    syncIdentity();
+    saveState();
+  });
+
+  function buildSpeakerPortrait(ev) {
+    const clean = String(ev.speaker || "P")
+      .replace(/^(Dr\.|Dra\.|Mtro\.|Mtra\.|Ing\.|MGTI|D\.C\.C\.)\s+/gi, "")
+      .trim();
+    const parts = clean.split(/\s+/).filter(Boolean);
+    const initials = ((parts[0] ? parts[0][0] : "P") + (parts[1] ? parts[1][0] : "")).toUpperCase();
+    const primary = ev.speakerColor || "#087f72";
+    const isFemale = /^(Dra\.|Mtra\.)/i.test(ev.speaker || "");
+    const isTeam = (ev.speaker || "").includes("·");
+
+    const hairSvg = isFemale
+      ? `<path d="M27 42c0-15 9-24 21-24s21 9 21 24v16c-4-3-7-8-7-15-4 2-9 3-14 3s-10-1-14-3c0 7-3 12-7 15V42z" fill="#17242a"/>`
+      : `<path d="M30 34c2-11 9-16 18-16s16 5 18 16c-4-4-10-6-18-6s-14 2-18 6z" fill="#17242a"/>`;
+
+    const badgeSvg = isTeam
+      ? `<circle cx="74" cy="74" r="16" fill="#831d3e" stroke="#fff" stroke-width="2"/><text x="74" y="79" fill="#fff" font-family="system-ui,sans-serif" font-size="12" font-weight="800" text-anchor="middle">CIC</text>`
+      : `<circle cx="74" cy="74" r="15" fill="${primary}" stroke="#fff" stroke-width="2"/><text x="74" y="78" fill="#fff" font-family="system-ui,sans-serif" font-size="11" font-weight="800" text-anchor="middle">${initials}</text>`;
+
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+      <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="${primary}" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#e3f5ee"/>
+        </linearGradient>
+      </defs>
+      <rect width="96" height="96" rx="48" fill="url(#g)"/>
+      <path d="M18 92c3-18 15-26 30-26s27 8 30 26" fill="${primary}"/>
+      <path d="M41 64h14l-7 12z" fill="#ffffff"/>
+      <rect x="43" y="52" width="10" height="14" rx="4" fill="#e9bea4"/>
+      <ellipse cx="48" cy="39" rx="15" ry="17" fill="#f2cbb2"/>
+      ${hairSvg}
+      <circle cx="43" cy="39" r="1.8" fill="#17242a"/>
+      <circle cx="53" cy="39" r="1.8" fill="#17242a"/>
+      <path d="M44 46q4 3 8 0" stroke="#9e5a49" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      ${badgeSvg}
+    </svg>`;
+    return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+  }
+
+  window.handleDriveImgFallback = function(imgEl) {
+    const driveId = imgEl.getAttribute("data-drive-id");
+    const step = Number(imgEl.getAttribute("data-step") || "0");
+    if (driveId && step === 0) {
+      imgEl.setAttribute("data-step", "1");
+      imgEl.src = "https://lh3.googleusercontent.com/d/" + driveId + "=w1200";
+      return;
+    }
+    if (driveId && step === 1) {
+      imgEl.setAttribute("data-step", "2");
+      imgEl.src = "https://drive.google.com/uc?export=view&id=" + driveId;
+      return;
+    }
+    imgEl.onerror = null;
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="400" height="225" viewBox="0 0 400 225">
+      <rect width="400" height="225" fill="#1b2b32"/>
+      <text x="200" y="102" fill="#7de2c6" font-family="sans-serif" font-size="15" font-weight="bold" text-anchor="middle">Captura en Google Drive</text>
+      <text x="200" y="128" fill="#dbe4e1" font-family="sans-serif" font-size="12" text-anchor="middle">Abre el enlace de Drive o adjunta en Editar</text>
+    </svg>`;
+    imgEl.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+  };
+
+  function render() {
+    const q = searchEl.value.trim().toLowerCase();
+    const dayFilter = dayFilterEl.value;
+
+    const filtered = state.events.filter((ev) => {
+      if (dayFilter && ev.date !== dayFilter) return false;
+      if (!q) return true;
+      const haystack = [
+        ev.dayLabel,
+        ev.title,
+        ev.speaker,
+        ev.speakerRole || "",
+        ev.kind,
+        ev.place,
+        ...(ev.reflection || [])
+      ].join(" ").toLowerCase();
+      return haystack.includes(q);
+    });
+
+    resultsEl.textContent = (q || dayFilter)
+      ? `Mostrando ${filtered.length} de ${state.events.length} actividades.`
+      : "";
+
+    timelineEl.innerHTML = "";
+    if (!filtered.length) {
+      const empty = document.createElement("p");
+      empty.className = "small";
+      empty.textContent = "No se encontraron actividades con ese criterio.";
+      timelineEl.appendChild(empty);
+      return;
+    }
+
+    const groups = new Map();
+    filtered.forEach((ev) => {
+      if (!groups.has(ev.date)) {
+        groups.set(ev.date, { date: ev.date, label: ev.dayLabel || ev.date, items: [] });
+      }
+      groups.get(ev.date).items.push(ev);
+    });
+
+    groups.forEach((group) => {
+      const dayHeader = document.createElement("div");
+      dayHeader.className = "day day-anchor";
+      dayHeader.id = "day-" + group.date;
+      dayHeader.innerHTML = `<h2>${escapeHtml(group.label)}</h2><span>${group.items.length} ${group.items.length === 1 ? "actividad" : "actividades"}</span>`;
+      timelineEl.appendChild(dayHeader);
+
+      const ul = document.createElement("ul");
+      ul.className = "timeline";
+
+      group.items.forEach((ev) => {
+        const li = document.createElement("li");
+        li.className = "eventcard";
+
+        const speakerSrc = (ev.speakerAsset && state.assets[ev.speakerAsset])
+          ? state.assets[ev.speakerAsset]
+          : buildSpeakerPortrait(ev);
+
+        const validEvidences = (ev.evidences || []).filter((img) => state.assets[img.asset]);
+        const countText = validEvidences.length === 1
+          ? "1 imagen"
+          : `${validEvidences.length} imágenes`;
+
+        const thumbStripHtml = validEvidences.length
+          ? `<div class="thumb-strip">
+              ${validEvidences.map((img, i) => `
+                <button type="button" class="thumb-btn" data-view-event="${ev.id}" data-view-idx="${i}" aria-label="Ampliar ${escapeHtml(img.label)}">
+                  <img src="${escapeHtml(state.assets[img.asset])}" data-drive-id="${escapeHtml(img.driveId || "")}" onerror="handleDriveImgFallback(this)" alt="${escapeHtml(img.label)}">
+                </button>
+              `).join("")}
+              <span class="thumb-count">${countText}</span>
+            </div>`
+          : `<div class="thumb-strip"><span class="thumb-count">0 imágenes · usa «Editar» para agregar evidencia</span></div>`;
+
+        const reflectionsHtml = (ev.reflection || ["", "", ""]).map((txt, idx) => `
+          <section>
+            <h4>${REFLECTION_TITLES[idx] || "Reflexión"}</h4>
+            <p>${escapeHtml(txt)}</p>
+          </section>
+        `).join("");
+
+        const galleryHtml = validEvidences.length
+          ? `<div class="gallery">${validEvidences.map((img, i) => `
+              <figure>
+                <button type="button" data-view-event="${ev.id}" data-view-idx="${i}" aria-label="Ampliar ${escapeHtml(img.label)}">
+                  <img src="${escapeHtml(state.assets[img.asset])}" data-drive-id="${escapeHtml(img.driveId || "")}" onerror="handleDriveImgFallback(this)" alt="${escapeHtml(img.label)}">
+                </button>
+                <figcaption>${escapeHtml(img.label)}</figcaption>
+              </figure>
+            `).join("")}</div>`
+          : "";
+
+        const linksHtml = (ev.links && ev.links.length)
+          ? `<div class="links">${ev.links.map((lnk) => `
+              <a href="${escapeHtml(lnk.url)}" target="_blank" rel="noopener">${escapeHtml(lnk.label || lnk.url)}</a>
+            `).join("")}</div>`
+          : "";
+
+        const timeRange = `${ev.start}–${ev.end} h · ${ev.kind}`;
+
+        li.innerHTML = `
+          <div class="cardhead">
+            <div>
+              <span class="badge">${escapeHtml(timeRange)}</span>
+              <h3>${escapeHtml(ev.title)}</h3>
+              <div class="speaker-box">
+                <img class="speaker-avatar" src="${escapeHtml(speakerSrc)}" alt="Fotografía de ${escapeHtml(ev.speaker)}">
+                <div class="speaker-info">
+                  <span class="speaker-name">${escapeHtml(ev.speaker)}</span>
+                  <span class="speaker-role">${escapeHtml(ev.speakerRole || ev.place)}</span>
+                </div>
+              </div>
+            </div>
+            <button type="button" data-edit="${ev.id}">Editar</button>
+          </div>
+          ${thumbStripHtml}
+          <details class="card-details">
+            <summary>Ver reflexión y evidencias</summary>
+            <div class="reflections">${reflectionsHtml}</div>
+            <div class="attachments">
+              ${galleryHtml}
+              ${linksHtml}
+            </div>
+          </details>
+        `;
+        ul.appendChild(li);
+      });
+
+      timelineEl.appendChild(ul);
+    });
+  }
+
+  function escapeHtml(str) {
+    return String(str || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  timelineEl.addEventListener("click", (e) => {
+    const editBtn = e.target.closest("[data-edit]");
+    if (editBtn) {
+      openEditor(editBtn.getAttribute("data-edit"));
+      return;
+    }
+    const viewBtn = e.target.closest("[data-view-event]");
+    if (viewBtn) {
+      openViewer(
+        viewBtn.getAttribute("data-view-event"),
+        Number(viewBtn.getAttribute("data-view-idx"))
+      );
+    }
+  });
+
+  function openEditor(id) {
+    const ev = state.events.find((x) => x.id === id);
+    if (!ev) return;
+    editingId = id;
+    pendingUploads = [];
+    pendingSpeakerAvatar = null;
+    $("editTitle").textContent = "Editar actividad · " + ev.dayLabel;
+    $("editEventTitle").value = ev.title || "";
+    $("editSpeakerName").value = ev.speaker || "";
+    $("speakerPhotoFile").value = "";
+    $("photos").value = "";
+    $("uploadPreview").innerHTML = "";
+    $("link").value = "";
+    $("editStatus").textContent = "";
+
+    const fieldsEl = $("editFields");
+    fieldsEl.innerHTML = REFLECTION_TITLES.map((label, i) => `
+      <label>${label}
+        <textarea data-ref-idx="${i}">${escapeHtml((ev.reflection && ev.reflection[i]) || "")}</textarea>
+      </label>
+    `).join("");
+
+    renderExistingAttachments(ev);
+    $("editor").showModal();
+  }
+
+  function renderExistingAttachments(ev) {
+    const listEl = $("list");
+    const imgs = ev.evidences || [];
+    const links = ev.links || [];
+    if (!imgs.length && !links.length) {
+      listEl.innerHTML = "";
+      return;
+    }
+    let html = `<p class="small"><strong>Adjuntos actuales</strong> (marca para eliminar al guardar):</p><ul id="existing">`;
+    imgs.forEach((img, idx) => {
+      html += `<li><label><input type="checkbox" data-del-img="${idx}"> Eliminar imagen: ${escapeHtml(img.label)}</label></li>`;
+    });
+    links.forEach((lnk, idx) => {
+      html += `<li><label><input type="checkbox" data-del-link="${idx}"> Eliminar enlace: ${escapeHtml(lnk.label || lnk.url)}</label></li>`;
+    });
+    html += `</ul>`;
+    listEl.innerHTML = html;
+  }
+
+  $("speakerPhotoFile").addEventListener("change", async (e) => {
+    const file = e.target.files && e.target.files[0];
+    if (!file) return;
+    try {
+      pendingSpeakerAvatar = await resizeImageToJpeg(file, 320, 0.86);
+    } catch (err) {
+      $("editStatus").textContent = "No se pudo procesar la foto del ponente.";
+    }
+  });
+
+  $("photos").addEventListener("change", async (e) => {
+    const files = Array.from(e.target.files || []);
+    pendingUploads = [];
+    $("uploadPreview").innerHTML = "";
+    for (const file of files) {
+      try {
+        const dataUrl = await resizeImageToJpeg(file, 800, 0.84);
+        pendingUploads.push({ label: file.name, dataUrl });
+        const fig = document.createElement("figure");
+        fig.innerHTML = `<img src="${dataUrl}" alt="${escapeHtml(file.name)}"><figcaption>${escapeHtml(file.name)}</figcaption>`;
+        $("uploadPreview").appendChild(fig);
+      } catch (err) {
+        $("editStatus").textContent = "Error procesando " + file.name;
+      }
+    }
+  });
+
+  function resizeImageToJpeg(file, maxWidth, quality) {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = () => {
+        const img = new Image();
+        img.onload = () => {
+          const scale = img.width > maxWidth ? maxWidth / img.width : 1;
+          const canvas = document.createElement("canvas");
+          canvas.width = Math.round(img.width * scale);
+          canvas.height = Math.round(img.height * scale);
+          const ctx = canvas.getContext("2d");
+          ctx.fillStyle = "#ffffff";
+          ctx.fillRect(0, 0, canvas.width, canvas.height);
+          ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+          resolve(canvas.toDataURL("image/jpeg", quality));
+        };
+        img.onerror = reject;
+        img.src = reader.result;
+      };
+      reader.onerror = reject;
+      reader.readAsDataURL(file);
+    });
+  }
+
+  $("editForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const ev = state.events.find((x) => x.id === editingId);
+    if (!ev) return;
+
+    const newTitle = $("editEventTitle").value.trim();
+    if (newTitle) ev.title = newTitle;
+
+    const newSpeaker = $("editSpeakerName").value.trim();
+    if (newSpeaker) ev.speaker = newSpeaker;
+
+    if (pendingSpeakerAvatar) {
+      const spkId = "spk_" + Date.now() + "_" + Math.random().toString(36).slice(2, 7);
+      state.assets[spkId] = pendingSpeakerAvatar;
+      ev.speakerAsset = spkId;
+    }
+
+    const textareas = $("editFields").querySelectorAll("textarea[data-ref-idx]");
+    ev.reflection = Array.from(textareas).map((ta) => ta.value.trim());
+
+    const delImgs = new Set(
+      Array.from($("list").querySelectorAll("input[data-del-img]:checked")).map((cb) => Number(cb.getAttribute("data-del-img")))
+    );
+    if (delImgs.size && ev.evidences) {
+      ev.evidences = ev.evidences.filter((img, idx) => {
+        if (delImgs.has(idx)) {
+          delete state.assets[img.asset];
+          return false;
+        }
+        return true;
+      });
+    }
+
+    const delLinks = new Set(
+      Array.from($("list").querySelectorAll("input[data-del-link]:checked")).map((cb) => Number(cb.getAttribute("data-del-link")))
+    );
+    if (delLinks.size && ev.links) {
+      ev.links = ev.links.filter((_, idx) => !delLinks.has(idx));
+    }
+
+    pendingUploads.forEach((item) => {
+      const assetId = "img_" + Date.now() + "_" + Math.random().toString(36).slice(2, 8);
+      state.assets[assetId] = item.dataUrl;
+      ev.evidences = ev.evidences || [];
+      ev.evidences.push({ kind: "image", asset: assetId, label: item.label });
+    });
+
+    const newUrl = $("link").value.trim();
+    if (newUrl) {
+      ev.links = ev.links || [];
+      ev.links.push({ label: "Evidencia adjunta", url: newUrl });
+    }
+
+    saveState("Cambios guardados.");
+    $("editor").close();
+    render();
+  });
+
+  $("cancel").addEventListener("click", () => $("editor").close());
+
+  function openViewer(eventId, idx) {
+    const ev = state.events.find((x) => x.id === eventId);
+    if (!ev || !ev.evidences) return;
+    viewerImages = ev.evidences.filter((img) => state.assets[img.asset]);
+    if (!viewerImages.length) return;
+    viewerIndex = Math.max(0, Math.min(idx, viewerImages.length - 1));
+    updateViewer();
+    $("viewer").showModal();
+  }
+
+  function updateViewer() {
+    const current = viewerImages[viewerIndex];
+    const largeEl = $("large");
+    $("imageTitle").textContent = current.label;
+    largeEl.setAttribute("data-drive-id", current.driveId || "");
+    largeEl.setAttribute("data-step", "0");
+    largeEl.onerror = function() { handleDriveImgFallback(largeEl); };
+    largeEl.src = state.assets[current.asset];
+    largeEl.alt = current.label;
+    $("imagePosition").textContent = `${viewerIndex + 1} de ${viewerImages.length}`;
+    $("previousImage").disabled = viewerIndex <= 0;
+    $("nextImage").disabled = viewerIndex >= viewerImages.length - 1;
+  }
+
+  $("previousImage").addEventListener("click", () => {
+    if (viewerIndex > 0) { viewerIndex--; updateViewer(); }
+  });
+  $("nextImage").addEventListener("click", () => {
+    if (viewerIndex < viewerImages.length - 1) { viewerIndex++; updateViewer(); }
+  });
+  $("closeImage").addEventListener("click", () => $("viewer").close());
+
+  searchEl.addEventListener("input", render);
+  dayFilterEl.addEventListener("change", render);
+  $("clearFilters").addEventListener("click", () => {
+    searchEl.value = "";
+    dayFilterEl.value = "";
+    render();
+  });
+
+  $("export").addEventListener("click", () => {
+    const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "respaldo_next2026_completo_240603.json";
+    a.click();
+    URL.revokeObjectURL(a.href);
+    statusEl.textContent = "Respaldo descargado.";
+  });
+
+  $("restore").addEventListener("click", () => $("backupFile").click());
+  $("backupFile").addEventListener("change", (e) => {
+    const file = e.target.files && e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const parsed = JSON.parse(reader.result);
+        if (!parsed || !Array.isArray(parsed.events)) throw new Error("Formato inválido");
+        state = {
+          teacher: parsed.teacher || "",
+          group: parsed.group || "",
+          events: parsed.events,
+          assets: Object.assign({}, defaultAssets, parsed.assets || {})
+        };
+        syncIdentity();
+        saveState("Respaldo restaurado correctamente.");
+        render();
+      } catch (err) {
+        statusEl.textContent = "El archivo de respaldo no es válido.";
+      }
+    };
+    reader.readAsText(file);
+  });
+
+  $("print").addEventListener("click", () => window.print());
+
+  syncIdentity();
+  render();
+})();
+</script>
+</body>
+</html>
